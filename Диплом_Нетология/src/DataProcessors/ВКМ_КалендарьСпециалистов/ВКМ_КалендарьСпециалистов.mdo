@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21bab6de-0458-475f-b5a0-b78f46607093">
+  <producedTypes>
+    <objectType typeId="892ebb41-8eab-4411-b369-e33b1278db90" valueTypeId="6326439f-fd00-4aa2-8200-6dc33c155b10"/>
+    <managerType typeId="e71a75ed-70d2-4bd8-81f0-ad155dc6b62b" valueTypeId="c89c8be5-bea6-4b5c-bf47-2c66d1a25726"/>
+  </producedTypes>
+  <name>ВКМ_КалендарьСпециалистов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Календарь специалистов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ВКМ_КалендарьСпециалистов.Form.Форма</defaultForm>
+  <forms uuid="7ab28b48-4685-4ceb-873c-1ec4245e6dec">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
